@@ -1,0 +1,8 @@
+name = "imagegallery"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+[assets]
+# Serve the Vite build output via Workers Assets
+binding = "ASSETS"
+directory = "./dist"
